@@ -1,5 +1,5 @@
 {
-  "dernier_mois": "août 2026",
+  "dernier_mois": "septembre 2026",
   "derniere_annee_complete": 2025,
   "suisse_nuitees_annee": 43930146,
   "suisse_vs_2019": 111.0,
@@ -107,8 +107,8 @@
   "geneve_duree_sejour": 1.93,
   "suisse_duree_sejour": 1.98,
   "annee_en_cours": {
-    "periode": "janvier-août 2026",
-    "suisse_vs_a1": -0.7,
-    "geneve_vs_a1": -0.3
+    "periode": "janvier-septembre 2026",
+    "suisse_vs_a1": -0.0,
+    "geneve_vs_a1": 0.5
   }
 }
